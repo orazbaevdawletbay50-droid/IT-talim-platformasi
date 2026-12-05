@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="O‘quvchilar uchun bepul IT va dasturlash darslari">
+  <title>IT Ta'lim — O‘rganish uchun platforma</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="IT Ta'lim bosh sahifa"><span class="brand-mark">IT</span><span>IT Ta'lim</span></a>
+    <nav aria-label="Asosiy menyu">
+      <a href="#courses" data-i18n="navCourses">Kurslar</a>
+      <a href="#about" data-i18n="navAbout">Platforma haqida</a>
+    </nav>
+    <div class="language-switch" aria-label="Tilni tanlash">
+      <button class="lang active" data-lang="uz">UZ</button>
+      <button class="lang" data-lang="kaa">QAA</button>
+      <button class="lang" data-lang="ru">RU</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">Kelajak ko‘nikmalari shu yerdan boshlanadi</p>
+        <h1 data-i18n="heroTitle">IT olamini <span>birgalikda</span> o‘rganamiz</h1>
+        <p class="hero-description" data-i18n="heroText">Dasturlashni sodda darslar, amaliy mashqlar va tushunarli qo‘llanmalar orqali o‘rganing.</p>
+        <a class="primary-button" href="#courses" data-i18n="heroButton">Kurslarni ko‘rish</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="code-window">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <p><span class="code-purple">function</span> <span class="code-blue">learn</span>() {</p>
+          <p class="indent"><span class="code-green">console</span>.log(<span class="code-yellow">'Hello, world!'</span>);</p>
+          <p>}</p>
+          <div class="code-cursor"></div>
+        </div>
+        <div class="floating-chip chip-one">HTML</div>
+        <div class="floating-chip chip-two">Python</div>
+        <div class="floating-chip chip-three">CSS</div>
+      </div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow" data-i18n="learnLabel">O‘rganishni boshlang</p>
+          <h2 data-i18n="coursesTitle">Boshlang‘ich kurslar</h2>
+        </div>
+        <p data-i18n="coursesNote">Yangi kurslar bosqichma-bosqich qo‘shiladi.</p>
+      </div>
+      <div class="course-grid">
+        <article class="course-card">
+          <div class="course-icon html-icon">&lt;/&gt;</div>
+          <p class="course-level" data-i18n="beginner">Boshlang‘ich</p>
+          <h3>HTML</h3>
+          <p data-i18n="htmlText">Veb-sahifa tuzilishini yaratishni o‘rganing.</p>
+          <span class="course-status" data-i18n="comingSoon">Tez orada</span>
+        </article>
+        <article class="course-card">
+          <div class="course-icon css-icon">✳</div>
+          <p class="course-level" data-i18n="beginner">Boshlang‘ich</p>
+          <h3>CSS</h3>
+          <p data-i18n="cssText">Saytga rang, uslub va chiroyli ko‘rinish bering.</p>
+          <span class="course-status" data-i18n="comingSoon">Tez orada</span>
+        </article>
+        <article class="course-card">
+          <div class="course-icon python-icon">Py</div>
+          <p class="course-level" data-i18n="beginner">Boshlang‘ich</p>
+          <h3>Python</h3>
+          <p data-i18n="pythonText">Dasturlash asoslari va ilk dasturlaringiz.</p>
+          <span class="course-status" data-i18n="comingSoon">Tez orada</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div>
+        <p class="eyebrow" data-i18n="aboutLabel">Bizning maqsad</p>
+        <h2 data-i18n="aboutTitle">IT bilimlari hamma uchun ochiq bo‘lsin.</h2>
+      </div>
+      <p data-i18n="aboutText">Platforma o‘quvchilarga video darslar, elektron materiallar va amaliy topshiriqlar orqali dasturlashni o‘rganishda yordam berish uchun yaratilmoqda.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> IT Ta'lim</span>
+    <span data-i18n="footerText">O‘rganing. Yarat­ing. Rivojlaning.</span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
